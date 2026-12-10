@@ -1,0 +1,14 @@
+// Cloudflare Worker that serves the static Astro build (no Worker script, no adapter).
+// Deployed by Workers Builds: build `npx astro build`, deploy `npx wrangler deploy`.
+{
+  "name": "bricksroo-com",
+  "compatibility_date": "2026-12-09",
+  "assets": {
+    "directory": "./dist",
+    // Unknown paths get src/pages/404.astro with a real 404 status.
+    "not_found_handling": "404-page"
+  },
+  // Branch builds run `npx wrangler preview`, which requires this block (empty: previews
+  // need no settings that differ from production).
+  "previews": {}
+}

@@ -1,9 +1,13 @@
 {
   "name": "bricksroo.com",
+  "type": "module",
   "version": "2.0.0",
   "description": "My personal website",
   "author": "bricksroo <mason@bricksroo.com>",
   "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
@@ -12,6 +16,6 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^4.16.8"
+    "astro": "^7.4.14"
   }
 }
