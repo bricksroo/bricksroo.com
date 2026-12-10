@@ -8,6 +8,9 @@
     // Unknown paths get src/pages/404.astro with a real 404 status.
     "not_found_handling": "404-page"
   },
+  // bricksroo.com is served by this Worker as a Custom Domain (Cloudflare manages its DNS record
+  // and certificate). www redirects to it via a Redirect Rule in the dashboard, not this Worker.
+  "routes": [{ "pattern": "bricksroo.com", "custom_domain": true }],
   // Branch builds run `npx wrangler preview`, which requires this block (empty: previews
   // need no settings that differ from production).
   "previews": {}
